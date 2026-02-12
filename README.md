@@ -1,3 +1,5 @@
+zzzz
+
 # gotraceui - an efficient frontend for Go execution traces
 
 Gotraceui is a tool for visualizing and analyzing Go execution traces. It is meant to be a faster, more accessible, and
@@ -36,11 +38,11 @@ Copies of the licenses of all dependencies can be found in LICENSE-THIRD-PARTY.
 
 ## Copyright
 
-All original work is copyrighted by its respective authors (consult the git log.)  
-Parts of the code are derived from Go, © The Go Authors.  
-Parts of the code are derived from Gio, © The Gio authors.  
-Parts of the code are derived from go-tinylfu, © Damian Gryski  
-`font/fallback.ttf` is derived from the DejaVu fonts, © Bitstream, © Tavmjong Bah  
+All original work is copyrighted by its respective authors (consult the git log.)
+Parts of the code are derived from Go, © The Go Authors.
+Parts of the code are derived from Gio, © The Gio authors.
+Parts of the code are derived from go-tinylfu, © Damian Gryski
+`font/fallback.ttf` is derived from the DejaVu fonts, © Bitstream, © Tavmjong Bah
 `doc/manual/images/olive.jpg` is © Charlotte Brandhorst-Satzkorn, photographer and owner of the subject.
 
 The compiled binary includes code from dependencies. These dependencies and their copyright holders can be found in `LICENSE-THIRD-PARTY`.
